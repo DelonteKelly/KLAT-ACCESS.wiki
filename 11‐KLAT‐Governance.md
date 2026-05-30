@@ -1,5 +1,3 @@
-# 11-KLAT-Governance
-
 ## Overview
 
 KLAT (Kelly Legacy Access Token) serves as the governance participation, contribution recognition, and access infrastructure token within the Kelly Legacy ecosystem.
