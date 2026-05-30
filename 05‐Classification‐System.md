@@ -1,263 +1,345 @@
-OFFICE OF THE FIDUCIARY 
+Version: v1.0.0
 
-Kelly Legacy Estates
+Status: Active
 
-Kelly Legacy Institute
+Authority: Office of the Fiduciary
+
+Institution: Kelly Legacy Institute
+
+Repository: KLAT-ACCESS
+
+Classification: Public Governance Standard
 
 ---
 
-Purpose
+Authority
 
-This document establishes the Classification System for the KLAT-ACCESS infrastructure.
+This Classification Standard establishes the framework governing participant classification within the KLAT-ACCESS infrastructure.
 
-The classification system provides a structured framework for organizing participants according to verification status, participation level, and institutional engagement.
+The Classification System provides a structured method for organizing participants according to verification status, participation history, governance standing, and institutional engagement.
 
-Classification supports:
+Classification serves as an administrative control supporting access administration, participation management, recognition eligibility, and governance continuity.
 
-- Access management
-- Participation pathways
-- Recognition administration
-- Governance organization
-- Continuity preservation
+---
 
+Mission
 
-Governance Objective
+The mission of the Classification System is to establish an orderly and documented structure through which participants may be organized, reviewed, and administered within the governance ecosystem.
 
-The objective of classification is to ensure that participation occurs within a documented and structured governance environment.
+Classification supports accountability, consistency, governance integrity, and institutional continuity.
 
-Classification supports consistency.
+---
 
-Classification supports accountability.
+Scope
 
-Classification supports continuity.
+This standard governs:
 
+- participant classification
+- classification eligibility
+- classification assignment
+- classification review
+- classification modification
+- classification records
+- participation pathways
 
-Classification Principle
+Classification applies to all participants within the KLAT-ACCESS ecosystem.
 
-Verification precedes classification.
+---
 
-Classification precedes recognition.
+Classification Philosophy
 
-Recognition precedes participation.
+Verification establishes eligibility.
 
-Record precedes recognition.
+Classification establishes standing.
 
-Structure determines outcome.
+Recognition acknowledges participation.
 
+Participation supports governance.
+
+Records preserve continuity.
+
+Classification shall not precede verification.
+
+Recognition shall not precede classification.
+
+Participation shall occur within documented governance pathways.
+
+---
+
+Governance Objectives
+
+The Classification System supports the following objectives:
+
+- organize participant engagement
+- support governance administration
+- establish participation pathways
+- support recognition eligibility
+- maintain governance consistency
+- preserve institutional records
+
+Classification exists to support structured governance participation.
+
+---
 
 Classification Framework
 
-KLAT-ACCESS maintains a tiered classification system designed to support institutional participation and governance engagement.
+The KLAT-ACCESS infrastructure maintains a tiered classification model.
 
+Classifications represent administrative participation designations and do not constitute ownership, authority, or governance office.
+
+---
 
 Public Observer
 
-Entry-level classification.
+The Public Observer classification serves as the introductory participation category.
 
-Characteristics:
+Participants may access:
 
-- Public educational resources
-- Public governance information
-- Introductory publications
-- General institutional awareness
+- public educational resources
+- public governance information
+- institutional publications
+- ecosystem updates
 
 Requirements:
 
-- Public access only
-- No verification required
+- public participation only
+- no verification required
 
 Participation Level:
 
 Introductory
 
+---
 
 Governance Participant
 
-Verified participant classification.
+The Governance Participant classification represents verified ecosystem participation.
 
-Characteristics:
+Participants may engage in:
 
-- Educational engagement
-- Governance participation
-- Curriculum access
-- Institutional involvement
+- educational programs
+- governance discussions
+- contributor activities
+- institutional initiatives
 
 Requirements:
 
-- Verification completed
-- Record created
-- Administrative review completed
+- successful verification
+- participant record creation
+- administrative review
 
 Participation Level:
 
 Active
 
+---
 
 Executive Access
 
-Advanced classification.
+Executive Access represents an advanced participation classification.
 
-Characteristics:
+Participants may access:
 
-- Strategic participation
-- Executive briefings
-- Advanced governance resources
-- Institutional initiatives
+- executive briefings
+- strategic initiatives
+- advanced governance resources
+- specialized participation opportunities
 
 Requirements:
 
-- Verified participation history
-- Administrative approval
-- Executive review where applicable
+- verified participation history
+- demonstrated engagement
+- administrative approval
+- executive review where applicable
 
 Participation Level:
 
 Advanced
 
+Executive Access remains subject to ongoing governance review.
 
-Classification Standards
+---
 
-Classification should be based upon:
+Classification Controls
 
-Verification Status
+Classification administration consists of four primary controls.
 
-Verification completed.
+Verification Eligibility
 
-Record Status
+Classification review shall not proceed absent successful verification.
 
-Administrative records established.
+Verification standards are governed by:
 
-Participation Activity
+03 – Verification Standards
 
-Documented engagement.
+---
 
 Administrative Review
 
-Classification reviewed and approved.
+Classification determinations require administrative review.
 
+Review activities may include:
 
-Classification Assignment Process
+- participation assessment
+- governance standing review
+- contributor evaluation
+- eligibility confirmation
 
-Step 01
+---
+
+Classification Assignment
+
+Classification assignments shall be documented within participant records.
+
+Assignments establish approved participation pathways.
+
+---
+
+Record Preservation
+
+Classification decisions require record preservation.
+
+Classification records support continuity, accountability, and governance administration.
+
+---
+
+Classification Lifecycle
+
+The standard classification sequence is:
 
 Verification Completed
 
 ↓
 
-Step 02
-
-Record Created
+Administrative Record Created
 
 ↓
 
-Step 03
-
-Participation Reviewed
+Participation Review
 
 ↓
 
-Step 04
-
-Classification Assigned
+Classification Evaluation
 
 ↓
 
-Step 05
-
-Recognition Recorded
+Classification Assignment
 
 ↓
 
-Step 06
+Recognition Eligibility
 
-Participation Authorized
+↓
 
+Participation Authorization
+
+---
+
+Classification Review
+
+Classifications may be reviewed periodically to ensure continued alignment with governance requirements.
+
+Review considerations may include:
+
+- participation history
+- contribution activity
+- verification updates
+- governance standing
+- administrative review findings
+
+Classification reviews support governance integrity and system consistency.
+
+---
 
 Classification Adjustments
 
-Classifications may be reviewed and adjusted based upon:
+Classifications may be modified based upon:
 
-- Participation history
-- Verification updates
-- Administrative review
-- Governance requirements
+- verified participation history
+- contributor activity
+- governance requirements
+- administrative determinations
 
-Classification adjustments should be documented.
+All classification adjustments shall be documented.
 
+Undocumented adjustments possess no governance standing.
+
+---
 
 Classification Limitations
 
 Classification does not create:
 
-Ownership Rights
+- ownership interests
+- equity interests
+- fiduciary office
+- governance authority
+- certification status
+- administrative authority
 
-No ownership interests.
+Classification establishes participation standing only.
 
-Equity Interests
+Separate governance appointments remain subject to independent authorization procedures.
 
-No equity interests.
-
-Fiduciary Authority
-
-No fiduciary office.
-
-Certification Status
-
-No certification unless separately granted.
-
-Administrative Authority
-
-No governance authority unless separately assigned.
-
+---
 
 Classification Records
 
 Classification records may include:
 
-- Participant identifier
-- Classification level
-- Assignment date
-- Reviewer
-- Verification status
-- Administrative notes
+- participant identifier
+- classification designation
+- assignment date
+- verification status
+- reviewer designation
+- classification history
+- administrative notes
 
-Documentation supports continuity.
+Classification records shall be preserved according to applicable record standards.
 
+---
 
-Classification Governance
+Governance Oversight
 
 Classification administration supports:
 
-- Accountability
-- Consistency
-- Record integrity
-- Governance organization
-- Continuity preservation
+- accountability
+- consistency
+- governance organization
+- record integrity
+- continuity preservation
 
-Human review remains required.
+Classification decisions remain subject to human review and governance oversight.
 
+Automated systems may support administration but shall not replace governance review.
 
-Governance Rule
+---
+
+Administrative Rule
 
 No verification.
 
-No classification.
+No classification eligibility.
 
-No recognition.
+No classification assignment.
 
+No recognition eligibility.
 
-Core Principle
+---
 
-Classification organizes participation.
+Governing Principle
 
-Participation supports governance.
+Verification establishes eligibility.
+
+Classification establishes standing.
+
+Recognition acknowledges participation.
 
 Structure determines outcome.
 
+---
 
-Authority
-
-Issued By
+Issuing Authority
 
 Office of the Fiduciary
 
