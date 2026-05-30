@@ -1,5 +1,3 @@
-02 – Access Framework
-
 Version: v1.0.0
 
 Status: Active
