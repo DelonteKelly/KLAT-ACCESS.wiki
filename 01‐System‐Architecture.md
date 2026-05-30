@@ -1,5 +1,3 @@
-01 – System Architecture
-
 Version: v1.0.0
 
 Status: Active
