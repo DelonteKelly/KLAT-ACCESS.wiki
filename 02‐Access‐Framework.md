@@ -1,199 +1,269 @@
-OFFICE OF THE FIDUCIARY 
+02 – Access Framework
 
-Kelly Legacy Estates
+Version: v1.0.0
 
-Kelly Legacy Institute
+Status: Active
+
+Authority: Office of the Fiduciary
+
+Institution: Kelly Legacy Institute
+
+Repository: KLAT-ACCESS
+
+Classification: Public Governance Standard
 
 ---
 
-Purpose
+Authority
 
-This document establishes the access framework for the KLAT-ACCESS infrastructure.
+This Access Framework establishes the standards governing participant entry, classification, review, and engagement within the KLAT-ACCESS infrastructure.
 
-The access framework defines how participants enter, progress through, and engage with the Kelly Legacy governance ecosystem.
+The framework defines the procedures through which individuals may enter the governance ecosystem, obtain classification status, and participate within authorized governance pathways.
 
-Access is structured.
+Access is administered through documented review, verification, and recordkeeping procedures.
+
+---
+
+Mission
+
+The mission of the Access Framework is to ensure that participation within the ecosystem occurs through structured, accountable, and documented processes.
+
+Access administration supports governance integrity, participant accountability, institutional continuity, and orderly ecosystem development.
+
+---
+
+Scope
+
+This framework governs:
+
+- participant onboarding
+- access review
+- participant classification
+- governance participation pathways
+- contributor access administration
+- recognition eligibility
+- access record management
+
+---
+
+Access Philosophy
+
+Access is not assumed.
 
 Access is reviewed.
 
 Access is documented.
 
+Participation follows verification.
 
-Governance Objective
+Recognition follows documented review.
 
-The objective of the access framework is to ensure that participation occurs through documented verification and review processes.
+Governance participation follows classification.
 
-Access supports:
+---
 
-- Educational engagement
-- Governance participation
-- Institutional coordination
-- Contribution recognition
-- Continuity preservation
+Governance Objectives
 
+The Access Framework supports the following objectives:
 
-Access Principle
+- educational engagement
+- governance participation
+- contributor development
+- institutional coordination
+- recognition administration
+- continuity preservation
 
-Access should be earned through participation and verification.
+Access administration exists to support structured participation rather than unrestricted admission.
 
-Recognition should follow documented review.
-
-Verification precedes recognition.
-
+---
 
 Access Classifications
 
+The KLAT-ACCESS infrastructure utilizes classifications to organize participation and governance engagement.
+
 Public Observer
 
-Entry-level classification.
+The Public Observer classification serves as the entry point into the ecosystem.
 
-Characteristics:
+Participants classified as Public Observers may access:
 
-- Public resources
-- Public publications
-- Introductory educational materials
-- General governance information
+- public publications
+- educational resources
+- governance information
+- institutional announcements
 
-Requirements:
+No verification is required.
 
-- No verification required
-
+---
 
 Governance Participant
 
-Verified participant classification.
+The Governance Participant classification provides access to structured participation opportunities.
 
-Characteristics:
+Participants may engage in:
 
-- Educational engagement
-- Curriculum participation
-- Governance pathway access
-- Institutional involvement
+- educational programs
+- governance discussions
+- ecosystem initiatives
+- contributor activities
 
-Requirements:
+Requirements include:
 
-- Verification review
-- Record creation
-- Administrative approval
+- verification review
+- participant record creation
+- administrative approval
 
+---
 
 Executive Access
 
-Advanced classification.
+Executive Access represents an advanced participation classification.
 
-Characteristics:
+Participants may access:
 
-- Strategic participation
-- Advanced governance resources
-- Executive briefings
-- Institutional initiatives
+- executive briefings
+- strategic initiatives
+- advanced governance resources
+- specialized ecosystem programs
 
-Requirements:
+Requirements include:
 
-- Verified participation
-- Administrative review
-- Classification approval
+- verified participation history
+- administrative review
+- classification approval
 
+Executive Access remains subject to ongoing governance review.
 
-Access Requirements
+---
 
-Access classifications may require:
+Access Administration
 
-Verification
+Access administration consists of four primary functions.
 
-Participant review.
+Verification Review
 
-Record Creation
+Verification establishes participant eligibility and administrative accountability.
 
-Creation of participant records.
+Verification activities may include:
+
+- identity review
+- wallet verification
+- participation review
+- record validation
+
+---
 
 Administrative Review
 
-Review of participation eligibility.
+Administrative review evaluates eligibility for participation and classification assignment.
+
+Reviews support consistency and governance integrity.
+
+---
 
 Classification Assignment
 
-Assignment of access level.
+Classification assignment determines the participant's approved governance pathway.
 
+Classifications are documented within participant records.
 
-Access Review Process
+---
 
-Step 01
+Participation Authorization
+
+Following classification assignment, participants may engage within approved governance activities and access pathways.
+
+Participation remains subject to governance standards and ongoing review.
+
+---
+
+Access Lifecycle
+
+The standard access sequence is:
 
 Participant Entry
 
 ↓
 
-Step 02
-
 Verification Review
 
 ↓
 
-Step 03
+Administrative Review
+
+↓
 
 Record Creation
 
 ↓
 
-Step 04
-
 Classification Assignment
 
 ↓
 
-Step 05
-
-Recognition
+Recognition Eligibility
 
 ↓
 
-Step 06
-
 Participation
 
+↓
 
-Access Governance
+Continuity
 
-Access administration supports:
+---
 
-- Accountability
-- Consistency
-- Documentation
-- Continuity
+Governance Controls
 
-Access decisions should be documented.
+Access administration shall be governed by the following controls:
 
-Recognition decisions should be recorded.
+- documented review procedures
+- classification standards
+- administrative accountability
+- record preservation requirements
+- governance oversight
 
+Access decisions shall be documented.
+
+Classification decisions shall be preserved.
+
+Participation status shall be reviewable.
+
+---
 
 Access Limitations
 
 Access classification does not create:
 
-- Ownership interests
-- Equity interests
-- Fiduciary authority
-- Certification status
-- Administrative authority
+- ownership interests
+- equity interests
+- fiduciary authority
+- governance office
+- certification status
+- administrative authority
 
-Participation remains subject to governance standards.
+Classification authorizes participation only within approved governance pathways.
 
+---
 
-Access Records
+Administrative Records
 
-Access records may include:
+Access administration requires maintenance of appropriate records.
 
-- Participant identifier
-- Verification status
-- Classification level
-- Review date
-- Administrative notes
+Records may include:
 
-Documentation supports continuity.
+- participant identifiers
+- verification status
+- classification assignments
+- review determinations
+- participation history
+- administrative notes
 
+Records support governance continuity and institutional accountability.
 
-Governance Rule
+---
+
+Administrative Rule
 
 No verification.
 
@@ -201,21 +271,23 @@ No review.
 
 No classification.
 
-No recognition.
+No participation authorization.
 
+---
 
-Core Principle
+Governing Principle
 
 Verification precedes recognition.
 
-Recognition precedes participation.
+Classification precedes participation.
+
+Records establish continuity.
 
 Structure determines outcome.
 
+---
 
-Authority
-
-Issued By
+Issuing Authority
 
 Office of the Fiduciary
 
