@@ -1,5 +1,3 @@
-03 – Verification Standards
-
 Version: v1.0.0
 
 Status: Active
