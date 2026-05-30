@@ -1,169 +1,255 @@
-OFFICE OF THE FIDUCIARY 
+Version: v1.0.0
 
-Kelly Legacy Estates
+Status: Active
 
-Kelly Legacy Institute
+Authority: Office of the Fiduciary
+
+Institution: Kelly Legacy Institute
+
+Repository: KLAT-ACCESS
+
+Classification: Public Governance Standard
 
 ---
 
-Purpose
+Authority
 
-This document establishes the operational rules governing participation within the KLAT-ACCESS infrastructure.
+This Operational Rules Standard establishes the governance controls, participation requirements, administrative responsibilities, and operational requirements governing the KLAT-ACCESS infrastructure.
 
-Operational rules provide the standards necessary to maintain consistency, accountability, verification, and continuity throughout the access environment.
+These rules support the consistent administration of verification, classification, recognition, participation, and record preservation activities throughout the ecosystem.
 
-These rules apply to:
+All participants, reviewers, administrators, and governance personnel are subject to applicable operational requirements.
 
-- Participants
-- Reviewers
-- Administrators
-- Verification processes
-- Recognition processes
+---
 
+Mission
 
-Governance Objective
+The mission of this standard is to establish operational discipline within the governance environment through documented procedures, administrative accountability, and record preservation.
 
-The objective of operational rules is to ensure that access, recognition, and participation occur within a documented governance framework.
+Operational consistency supports governance integrity.
 
-Operational discipline supports:
+Governance integrity supports institutional continuity.
 
-- Accountability
-- Record integrity
-- Recognition consistency
-- Institutional continuity
+---
 
+Scope
 
-Operational Rule 01
+This standard governs:
 
-Verification Precedes Recognition
+- participant conduct
+- verification activities
+- classification administration
+- recognition administration
+- operational review procedures
+- record management requirements
+- governance oversight activities
 
-Recognition shall not be granted without verification.
+These standards apply throughout the KLAT-ACCESS infrastructure.
 
-Verification should include:
+---
 
-- Administrative review
-- Record creation
-- Classification assignment
+Operational Philosophy
 
-Recognition follows documented verification.
+Governance requires consistency.
 
+Consistency requires documented procedures.
 
-Operational Rule 02
+Documented procedures require records.
 
-Record Precedes Recognition
+Records preserve continuity.
 
-Recognition requires an administrative record.
+Operational discipline supports governance integrity.
+
+---
+
+Governance Objectives
+
+The Operational Rules Standard supports the following objectives:
+
+- establish operational consistency
+- support administrative accountability
+- preserve governance integrity
+- maintain record continuity
+- support participant review processes
+- strengthen ecosystem administration
+
+Operational controls exist to ensure orderly governance administration.
+
+---
+
+Operational Controls
+
+The KLAT-ACCESS infrastructure operates under the following governance controls.
+
+Control 01 – Verification Requirement
+
+Verification is required prior to recognition eligibility.
+
+Recognition review shall not proceed absent documented verification.
+
+Verification activities may include:
+
+- participant review
+- administrative review
+- record validation
+- classification eligibility review
+
+Verification standards are governed by:
+
+03 – Verification Standards
+
+---
+
+Control 02 – Record Requirement
+
+Recognition, classification, and participation determinations require supporting records.
 
 Records support:
 
-- Accountability
-- Verification
-- Classification
-- Continuity
+- accountability
+- reviewability
+- continuity
+- governance integrity
+
+Undocumented actions possess no administrative standing.
 
 No record.
 
 No recognition.
 
+---
 
-Operational Rule 03
+Control 03 – Wallet Limitation
 
-Wallet Ownership Does Not Equal Recognition
+Wallet ownership does not establish:
 
-Possession of a wallet address does not create:
+- recognition
+- participation status
+- contributor standing
+- governance authority
+- executive designation
 
-- Membership
-- Recognition
-- Certification
-- Governance authority
-- Executive access
+Wallets support administrative processes only.
 
-Wallets support verification processes.
+Wallet verification remains subject to independent review procedures.
 
-Wallets do not create recognition independently.
+---
 
+Control 04 – Classification Review
 
-Operational Rule 04
+Classification assignments require documented administrative review.
 
-Classification Requires Administrative Review
+Classification determinations may consider:
 
-Classifications should be assigned through documented review procedures.
+- verification status
+- participation history
+- contributor activity
+- governance requirements
 
-Classification assignment should consider:
+Classification assignments shall be recorded.
 
-- Verification status
-- Participation history
-- Administrative review
-- Governance requirements
+Classification standards are governed by:
 
-Human review remains required.
+05 – Classification System
 
+---
 
-Operational Rule 05
+Control 05 – Human Oversight
 
-Human Review Remains Final
+Human review remains the controlling authority for governance determinations.
 
-AI systems, automation tools, and digital infrastructure may support operational processes.
-
-Final authority remains with documented human review.
+Automated systems, artificial intelligence systems, and administrative tools may support operational activities but shall not replace governance oversight.
 
 Human review governs:
 
-- Recognition decisions
-- Classification assignments
-- Verification outcomes
-- Administrative determinations
+- verification outcomes
+- classification assignments
+- recognition determinations
+- participation authorization
+- administrative actions
 
+---
 
 Participant Responsibilities
 
 Participants are responsible for:
 
-- Providing accurate information
-- Following governance procedures
-- Maintaining updated records where applicable
-- Participating in verification processes
-- Complying with operational standards
+- providing accurate information
+- participating in verification procedures
+- complying with governance standards
+- maintaining required records where applicable
+- supporting administrative review processes
 
+Participation remains subject to governance requirements.
 
-Reviewer Responsibilities
+---
 
-Reviewers are responsible for:
+Administrative Responsibilities
 
-- Conducting verification reviews
-- Maintaining records
-- Applying classifications consistently
-- Preserving documentation
-- Supporting governance integrity
+Administrators and reviewers are responsible for:
 
+- conducting reviews consistently
+- preserving records
+- documenting determinations
+- maintaining governance standards
+- supporting operational accountability
 
-Documentation Standards
+Administrative actions shall be reviewable and documented.
 
-Operational activities should maintain records when applicable.
+---
+
+Documentation Requirements
+
+Operational activities requiring review or determination shall be supported by appropriate records.
 
 Records may include:
 
-- Verification records
-- Classification records
-- Recognition records
-- Administrative review records
+- verification records
+- classification records
+- recognition records
+- review records
+- administrative determinations
 
-Documentation supports continuity.
+Documentation establishes continuity and institutional memory.
 
+---
 
-Compliance Standard
+Compliance Requirements
 
 Operational compliance supports:
 
-- Accountability
-- Consistency
-- Governance integrity
-- Continuity preservation
+- accountability
+- consistency
+- governance integrity
+- continuity preservation
 
-Failure to follow operational procedures may result in additional review requirements.
+Failure to comply with governance procedures may result in:
 
+- additional review
+- delayed processing
+- classification reconsideration
+- participation restrictions
 
-Governance Rule
+Administrative actions remain subject to documented review procedures.
+
+---
+
+Governance Oversight
+
+Operational administration shall remain subject to governance oversight.
+
+Oversight supports:
+
+- procedural consistency
+- record integrity
+- accountability
+- continuity preservation
+
+Governance oversight remains an ongoing administrative function.
+
+---
+
+Administrative Rule
 
 No verification.
 
@@ -173,19 +259,21 @@ No recognition.
 
 No continuity.
 
+---
 
-Core Principle
+Governing Principle
 
 Operational discipline supports governance.
 
-Governance supports continuity.
+Governance preserves continuity.
+
+Records preserve institutional memory.
 
 Structure determines outcome.
 
+---
 
-Authority
-
-Issued By
+Issuing Authority
 
 Office of the Fiduciary
 
